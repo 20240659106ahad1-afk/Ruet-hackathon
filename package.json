@@ -1,0 +1,27 @@
+{
+  "name": "night-watch",
+  "version": "1.0.0",
+  "description": "Night Watch — real-time fraud rule engine (BYTE CITY AI Hackathon, Mission 01)",
+  "main": "dist/src/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "replay": "tsx scripts/replay.ts",
+    "load": "tsx scripts/load.ts"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "fastify": "^5.12.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}
